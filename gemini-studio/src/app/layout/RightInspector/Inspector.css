@@ -1,0 +1,9 @@
+.inspector {
+  width: 280px;
+  padding: 0;
+  color: var(--color-text-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow-y: auto;
+}

@@ -1,0 +1,27 @@
+.menu-bar {
+  padding: 4px 8px;
+  color: var(--color-text-secondary);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.menu-group {
+  display: flex;
+  gap: 4px;
+}
+
+.menu-item {
+  background: none;
+  border: none;
+  color: var(--color-text-secondary);
+  padding: 6px 12px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  font-size: 0.875rem;
+}
+
+.menu-item:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--color-text-primary);
+}

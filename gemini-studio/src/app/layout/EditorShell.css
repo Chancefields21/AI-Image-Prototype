@@ -1,0 +1,36 @@
+.editor-shell {
+  display: grid;
+  grid-template-areas:
+    'top top top'
+    'left main right'
+    'bottom bottom bottom';
+  grid-template-rows: auto 1fr auto;
+  grid-template-columns: auto 1fr auto;
+  height: 100vh;
+  width: 100vw;
+  background-color: var(--color-background);
+  gap: 8px;
+  padding: 8px;
+}
+
+.shell-top {
+  grid-area: top;
+}
+.shell-left {
+  grid-area: left;
+}
+.shell-main {
+  grid-area: main;
+  background-color: #000; /* Canvas background */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+}
+.shell-right {
+  grid-area: right;
+}
+.shell-bottom {
+  grid-area: bottom;
+}

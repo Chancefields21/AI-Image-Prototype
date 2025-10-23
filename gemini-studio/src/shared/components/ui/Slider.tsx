@@ -1,0 +1,23 @@
+import React from 'react';
+import * as SliderPrimitive from '@radix-ui/react-slider';
+import clsx from 'clsx';
+import './Slider.css';
+
+const Slider = React.forwardRef<
+  React.ElementRef<typeof SliderPrimitive.Root>,
+  React.ComponentPropsWithoutRef<typeof SliderPrimitive.Root>
+>(({ className, ...props }, ref) => (
+  <SliderPrimitive.Root
+    ref={ref}
+    className={clsx('slider-root', className)}
+    {...props}
+  >
+    <SliderPrimitive.Track className="slider-track">
+      <SliderPrimitive.Range className="slider-range" />
+    </SliderPrimitive.Track>
+    <SliderPrimitive.Thumb className="slider-thumb focus-ring" />
+  </SliderPrimitive.Root>
+));
+Slider.displayName = SliderPrimitive.Root.displayName;
+
+export { Slider };

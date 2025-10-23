@@ -1,0 +1,47 @@
+.panel {
+  background-color: var(--color-panels);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border);
+  overflow: hidden;
+}
+
+.panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  border-bottom: 1px solid var(--color-border);
+  cursor: default;
+}
+
+.panel-header h3 {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.panel-content {
+  padding: 12px;
+}
+
+.panel-collapse-button {
+  background: none;
+  border: none;
+  color: var(--color-text-secondary);
+  cursor: pointer;
+  padding: 4px;
+  border-radius: var(--radius-sm);
+}
+
+.panel-collapse-button:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.panel-chevron {
+  transition: transform 200ms ease-in-out;
+}
+
+.panel-chevron-collapsed {
+  transform: rotate(-90deg);
+}

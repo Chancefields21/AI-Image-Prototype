@@ -1,0 +1,14 @@
+.tool-sidebar {
+  padding: 8px;
+  width: 60px;
+  color: var(--color-text-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tool-group {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}

@@ -1,0 +1,25 @@
+.welcome-modal-content {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.welcome-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.welcome-recents h4 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 0.5rem;
+}
+
+.welcome-recents p {
+  color: var(--color-text-secondary);
+  font-style: italic;
+  text-align: center;
+  margin: 1rem 0;
+}

@@ -1,0 +1,32 @@
+.crop-scrim {
+  position: absolute;
+  background-color: rgba(0, 0, 0, 0.5);
+  pointer-events: none;
+}
+
+.crop-box {
+  position: absolute;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.5);
+  pointer-events: none;
+}
+
+.crop-handle {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  background-color: var(--color-focus-ring);
+  border: 1px solid #fff;
+  border-radius: 50%;
+  pointer-events: all;
+  cursor: grab;
+}
+
+.crop-handle.top-left { top: -5px; left: -5px; }
+.crop-handle.top-center { top: -5px; left: 50%; transform: translateX(-50%); }
+.crop-handle.top-right { top: -5px; right: -5px; }
+.crop-handle.middle-left { top: 50%; left: -5px; transform: translateY(-50%); }
+.crop-handle.middle-right { top: 50%; right: -5px; transform: translateY(-50%); }
+.crop-handle.bottom-left { bottom: -5px; left: -5px; }
+.crop-handle.bottom-center { bottom: -5px; left: 50%; transform: translateX(-50%); }
+.crop-handle.bottom-right { bottom: -5px; right: -5px; }
